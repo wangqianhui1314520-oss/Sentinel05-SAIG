@@ -34,3 +34,6 @@ Windows 10/11 x64；建议 4 核 CPU、8 GB 内存、1 GB 可用磁盘及 Chrome
 YOLOX-S（Apache-2.0），本机 CPU 推理。见[检测模型来源](licenses/detector-source.md)、[本版素材说明](licenses/本版说明.md)及[运行库清单](licenses/vision-runtime.md)。入口为 `start.py`，检测与规则在 `analysis.py`，网页交互在 `web/lab.js`。
 
 仅用合规公开图片、AI 合成图或经本人同意的自摄静态图；不使用真实监控或视频。不做人脸识别、身份比对、自动定性或处置。
+
+## 模型与预训练说明
+- 检测模型为 Megvii YOLOX 官方发布的 YOLOX-S **预训练** ONNX 权重（COCO 预训练，Apache-2.0，官方原件未改动）；本工程**仅做本地 CPU 离线推理，未再训练、未微调**。详见 [licenses/detector-source.md](licenses/detector-source.md)。
